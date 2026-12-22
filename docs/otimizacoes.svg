@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 490" role="img" aria-labelledby="title desc">
+<title id="title">Windows Low RAM 2.0: três perfis em uma ferramenta</title>
+<desc id="desc">CPU, RAM e disco com as configurações aplicadas e os recursos preservados. Diagrama conceitual, não benchmark.</desc>
+<rect x="0" y="0" width="1040" height="490" rx="22" fill="#101a29"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="42" y="52" font-size="30" font-weight="700" fill="#f2f6ff">Três perfis. Um único script.</text>
+<text x="42" y="84" font-size="17" fill="#a9b9ce">Windows 10/11 · PCs antigos · Configurações persistentes</text>
+<g transform="translate(40,115)">
+<rect width="308" height="253" rx="16" fill="#192a3d" stroke="#3d536b"/>
+<rect x="18" y="18" width="48" height="48" rx="11" fill="#294b6f"/>
+<g fill="none" stroke="#86c5ff" stroke-width="2.6"><rect x="30" y="30" width="24" height="24" rx="4"/><path d="M36 24v6m12-6v6M36 54v6m12-6v6M24 36h6m-6 12h6m24-12h6m-6 12h6"/><rect x="37" y="37" width="10" height="10" rx="1"/></g>
+<text x="80" y="49" font-size="23" font-weight="700" fill="#fff">CPU</text>
+<text x="18" y="112" font-size="34" font-weight="700" fill="#86c5ff">10%</text>
+<text x="18" y="138" font-size="15" fill="#a9b9ce">Meta média de verificações</text>
+<path d="M18 155h272" stroke="#3d536b"/>
+<text x="18" y="182" font-size="16" fill="#e2eaf4">• Prioridade baixa do Defender</text>
+<text x="18" y="208" font-size="16" fill="#e2eaf4">• Verificação rápida agendada</text>
+<text x="18" y="234" font-size="16" fill="#e2eaf4">• Limitação durante ociosidade</text>
+</g>
+<g transform="translate(366,115)">
+<rect width="308" height="253" rx="16" fill="#192a3d" stroke="#3d536b"/>
+<rect x="18" y="18" width="48" height="48" rx="11" fill="#254b42"/>
+<g fill="none" stroke="#78e0a9" stroke-width="2.4"><rect x="26" y="32" width="32" height="19" rx="2"/><rect x="30" y="36" width="7" height="9"/><rect x="39" y="36" width="7" height="9"/><rect x="48" y="36" width="6" height="9"/><path d="M30 51v5m6-5v5m6-5v5m6-5v5m6-5v5"/></g>
+<text x="80" y="49" font-size="23" font-weight="700" fill="#fff">RAM</text>
+<text x="18" y="112" font-size="28" font-weight="700" fill="#78e0a9">Menos tarefas</text>
+<text x="18" y="138" font-size="15" fill="#a9b9ce">Serviços auxiliares, se presentes</text>
+<path d="M18 155h272" stroke="#3d536b"/>
+<text x="18" y="182" font-size="16" fill="#e2eaf4">• Dell TechHub e SupportAssist</text>
+<text x="18" y="208" font-size="16" fill="#e2eaf4">• Dell Client Management</text>
+<text x="18" y="234" font-size="16" fill="#e2eaf4">• Paginação preservada</text>
+</g>
+<g transform="translate(692,115)">
+<rect width="308" height="253" rx="16" fill="#192a3d" stroke="#3d536b"/>
+<rect x="18" y="18" width="48" height="48" rx="11" fill="#55482d"/>
+<g fill="none" stroke="#ffd18b" stroke-width="2.4"><rect x="29" y="27" width="26" height="30" rx="4"/><circle cx="42" cy="40" r="9"/><circle cx="42" cy="40" r="2"/><path d="m49 52-5-9m5 9h4"/></g>
+<text x="80" y="49" font-size="23" font-weight="700" fill="#fff">Disco</text>
+<text x="18" y="112" font-size="28" font-weight="700" fill="#ffd18b">Menos I/O</text>
+<text x="18" y="138" font-size="15" fill="#a9b9ce">Redução de atividade auxiliar</text>
+<path d="M18 155h272" stroke="#3d536b"/>
+<text x="18" y="182" font-size="16" fill="#e2eaf4">• SysMain e Search desativados</text>
+<text x="18" y="208" font-size="16" fill="#e2eaf4">• P2P de downloads desativado</text>
+<text x="18" y="234" font-size="16" fill="#e2eaf4">• HD ativo na tomada</text>
+</g>
+<rect x="40" y="387" width="960" height="65" rx="12" fill="#203b34" stroke="#3e6e5d"/>
+<path d="m62 420 8 8 16-18" fill="none" stroke="#78e0a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="99" y="415" font-weight="700" font-size="18" fill="#b7f3ce">Preservados: proteção em tempo real, Windows Update, paginação e drivers</text>
+<text x="99" y="438" font-size="14" fill="#c0d9d0">Backup antes de aplicar · Sem processo residente · Diagrama, não benchmark</text>
+</g></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" role="img" aria-labelledby="title desc">
+<title id="title">Fluxo de aplicação e restauração</title>
+<desc id="desc">Consultar ou simular, salvar backup, aplicar, verificar. Se necessário, restaurar o backup.</desc>
+<rect width="1040" height="340" rx="22" fill="#101a29"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="17">
+<text x="38" y="48" fill="#f2f6ff" font-size="28" font-weight="700">Controle de alterações</text>
+<text x="38" y="77" fill="#a9b9ce" font-size="16">As configurações são registradas antes de qualquer alteração.</text>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#8ca5c3"/></marker></defs>
+<g stroke="#8ca5c3" stroke-width="2" marker-end="url(#arrow)" fill="none">
+<path d="M255 151H277"/><path d="M495 151H517"/><path d="M735 151H757"/>
+<path d="M869 204V237H705"/><path d="M335 237H145V204"/>
+</g>
+<g fill="#192a3d" stroke="#425b77">
+<rect x="38" y="103" width="217" height="98" rx="13"/><rect x="278" y="103" width="217" height="98" rx="13"/>
+<rect x="518" y="103" width="217" height="98" rx="13"/><rect x="758" y="103" width="242" height="98" rx="13"/>
+</g>
+<g fill="#f2f6ff" font-size="20" font-weight="700">
+<text x="56" y="137">Consultar / simular</text><text x="296" y="137">Salvar backup</text><text x="536" y="137">Aplicar</text><text x="776" y="137">Verificar</text>
+</g>
+<g fill="#b8c9dc" font-size="15">
+<text x="56" y="166">Status / WhatIf</text><text x="56" y="185">Sem alterações</text>
+<text x="296" y="166">unified-v2.json</text><text x="296" y="185">Estado original</text>
+<text x="536" y="166">CPU + RAM + disco</text><text x="536" y="185">Itens disponíveis</text>
+<text x="776" y="166">Status e Measure</text><text x="776" y="185">Avisos e erros parciais</text>
+</g>
+<rect x="335" y="217" width="370" height="78" rx="13" fill="#203b34" stroke="#3e6e5d"/>
+<text x="355" y="249" font-size="20" font-weight="700" fill="#b7f3ce">Restaurar, se necessário</text>
+<text x="355" y="275" font-size="15" fill="#c0d9d0">Retorna ao estado salvo na primeira aplicação</text>
+</g></svg>
